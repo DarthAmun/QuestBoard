@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "type": "quest",
+  "campaignId": 2,
+  "exportedAt": "2026-05-13T18:02:11.861Z",
+  "entries": [
+    {
+      "id": 95,
+      "campaignId": 2,
+      "type": "quest",
+      "name": "Claiming Dungeons",
+      "content": "The group wants to claim dungeons.\nThey tried applied at the headquarter of {{faction: The Seven Crowns Conclave}} for claiming the {{location: Tower of First Thunder}}\n\n...",
+      "attributes": {
+        "status": "active"
+      },
+      "createdAt": "2026-05-13T17:58:15.627Z",
+      "updatedAt": "2026-05-13T17:58:15.627Z"
+    },
+    {
+      "id": 94,
+      "campaignId": 2,
+      "type": "quest",
+      "name": "Corrupted Runes",
+      "content": "{{npc: Eisem Irrem}} wants to get his hands on a corrupted rune if that exists.",
+      "attributes": {
+        "status": "active",
+        "questGiver": "Eisem Irrem"
+      },
+      "createdAt": "2026-05-13T17:56:56.351Z",
+      "updatedAt": "2026-05-13T17:56:56.351Z"
+    },
+    {
+      "id": 93,
+      "campaignId": 2,
+      "type": "quest",
+      "name": "UBoot",
+      "content": "The group wants to make a UBoot their main base.\nThey know how to build it but need a lot of components and/ond or money.",
+      "attributes": {
+        "status": "dormant",
+        "reward": "Mobile Base"
+      },
+      "createdAt": "2026-05-13T17:53:38.251Z",
+      "updatedAt": "2026-05-13T17:56:17.955Z"
+    },
+    {
+      "id": 92,
+      "campaignId": 2,
+      "type": "quest",
+      "name": "A new Guild",
+      "content": "The group has been given a guild by the {{faction: The Seven Crowns Conclave}} to find out more about the corruption and the sudden dungeon breaks.\nNow they need people, contracts, ... the whole stack. \n\nPossible Jobs to fill:\n- Spymaster\n- Trainer\n- Merchant\n- Alchimist\n- Someone to craft spell scrolls\n- ...\n\nSome logistics are missing:\n- How to get from A to B more efficient \n- How to sale loot for more profit\n- ...\n\nWhat to do with the headquarter what rooms are needed or addons:\n- ...",
+      "attributes": {
+        "status": "dormant"
+      },
+      "createdAt": "2026-05-13T15:27:36.930Z",
+      "updatedAt": "2026-05-13T17:54:52.049Z"
+    },
+    {
+      "id": 91,
+      "campaignId": 2,
+      "type": "quest",
+      "name": "Assassins!",
+      "content": "The group got attacked by assassins. Two times! \nThere were mentiones of an assassins guild in {{location: Eryndor}} where the leader is {{npc: Halvas}}\nThey also have a letter sealed with magic that {{npc: Liraeth VelThara}} identified the paper as the same {{npc: Halvas}} used in their encounter to write their contracts on.\n",
+      "attributes": {
+        "status": "dormant"
+      },
+      "createdAt": "2026-05-13T15:24:58.902Z",
+      "updatedAt": "2026-05-13T15:27:34.368Z"
+    },
+    {
+      "id": 36,
+      "campaignId": 2,
+      "type": "quest",
+      "name": "The Corruption",
+      "content": "The Codex has given the quest to find out more about the corruption.",
+      "attributes": {
+        "status": "active",
+        "questGiver": "The Codex"
+      },
+      "createdAt": "2026-03-21T13:45:13.299Z",
+      "updatedAt": "2026-05-13T15:24:56.340Z"
+    }
+  ]
+}

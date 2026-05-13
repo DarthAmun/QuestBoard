@@ -1,0 +1,10 @@
+{
+  "name": "QuestBoard",
+  "short_name": "QuestBoard",
+  "description": "Adventurers' Notice Board — a read-only quest ledger for your campaign",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#2a1d11",
+  "theme_color": "#2a1d11",
+  "icons": []
+}

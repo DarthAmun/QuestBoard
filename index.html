@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="parchment">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>QuestBoard · Adventurers' Notice Board</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#2a1d11" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* ---- Theme: Midnight (dark ink on indigo paper) ---- */
+    html[data-theme="midnight"] {
+      --board-bg-1: #0d1024;
+      --board-bg-2: #181c3a;
+      --paper-1: #d7d5c4;
+      --paper-2: #b8b3a0;
+      --paper-edge: #6d6a55;
+      --paper-stain: rgba(40, 30, 70, 0.18);
+      --ink: #14122a;
+      --ink-soft: #2d2a52;
+      --ink-faint: #54507a;
+      --rule: rgba(20, 18, 42, 0.25);
+      --wax-active: oklch(54% 0.18 270);
+      --wax-dormant: oklch(40% 0.02 270);
+      --wax-completed: oklch(50% 0.13 175);
+      --entity-npc: oklch(38% 0.14 320);
+      --entity-location: oklch(36% 0.12 220);
+      --entity-faction: oklch(40% 0.14 80);
+    }
+    html[data-theme="midnight"] body {
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(140, 130, 255, 0.08), transparent 60%),
+        radial-gradient(ellipse at 50% 100%, rgba(0,0,0,0.6), transparent 60%),
+        repeating-linear-gradient(
+          90deg,
+          var(--board-bg-1),
+          var(--board-bg-2) 220px,
+          var(--board-bg-1) 440px
+        );
+    }
+
+    /* ---- Theme: Arcane (deep green felt + cream paper) ---- */
+    html[data-theme="arcane"] {
+      --board-bg-1: #0f2018;
+      --board-bg-2: #163024;
+      --paper-1: #efe7d2;
+      --paper-2: #ddd0ac;
+      --paper-edge: #aa9560;
+      --ink: #1c1408;
+      --ink-soft: #4a3618;
+      --ink-faint: #87714a;
+      --wax-active: oklch(50% 0.16 145);
+      --wax-dormant: oklch(42% 0.02 145);
+      --wax-completed: oklch(48% 0.15 55);
+      --entity-npc: oklch(40% 0.13 340);
+      --entity-location: oklch(40% 0.13 200);
+      --entity-faction: oklch(40% 0.15 55);
+    }
+    html[data-theme="arcane"] body {
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(140, 200, 160, 0.08), transparent 55%),
+        radial-gradient(ellipse at 50% 100%, rgba(0,0,0,0.55), transparent 60%),
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.02) 1px, transparent 2px),
+        radial-gradient(circle at 70% 80%, rgba(255,255,255,0.02) 1px, transparent 2px),
+        repeating-linear-gradient(
+          135deg,
+          var(--board-bg-1) 0 6px,
+          var(--board-bg-2) 6px 12px
+        );
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React + Babel -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
