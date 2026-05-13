@@ -1,4 +1,4 @@
-# QuestBoard
+# QuestBoard v1
 
 A read-only quest notice board for your TTRPG campaign, published via GitHub Pages.  
 No backend, no hosting costs — just a JSON file and a commit.
